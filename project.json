@@ -1,0 +1,42 @@
+{
+  "title": "Sin nombre",
+  "date": "26/03/06",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "análisi.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 13,
+  "mediaFiles": 18,
+  "totalSize": 193238,
+  "files": [
+    "9.png",
+    "análisi.jclic",
+    "análisi.jclic.js",
+    "balanza.jpg",
+    "dibujo1.jpg",
+    "favicon.ico",
+    "fuerza.jpg",
+    "icon-192.png",
+    "icon-72.png",
+    "ielectr.jpg",
+    "ilumin.jpg",
+    "imsmanifest.xml",
+    "index.html",
+    "insignia.jpg",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "regla.jpg",
+    "reloj.jpg",
+    "tempe.jpg",
+    "trabajo.jpg",
+    "velo.jpg",
+    "y.png"
+  ]
+}

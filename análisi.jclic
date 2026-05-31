@@ -1,0 +1,1037 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="análisi" version="0.1.3">
+ <settings>
+  <title>Sin nombre</title>
+  <revision description="created" date="3/26/06" />
+  <descriptors />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es" />
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="cara" navButtons="fwd" />
+  <item id="start" name="magn.txa" navButtons="fwd" />
+  <item name="P5" navButtons="fwd" />
+  <item name="magfu.sop" navButtons="fwd" />
+  <item name="fur.ass" navButtons="fwd" />
+  <item name="homo.ass" navButtons="fwd" />
+  <item name="P1" navButtons="fwd" />
+  <item name="P3" navButtons="fwd" />
+  <item name="P4" navButtons="fwd" />
+  <item name="P6" navButtons="fwd" />
+  <item name="P2" navButtons="fwd" />
+  <item name="p8" navButtons="fwd" />
+  <item name="P9" navButtons="none" />
+ </sequence>
+ <activities>
+  <activity class="@text.WrittenAnswer" name="P1" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style shadow="true">
+      <font family="Arial" size="17" bold="true" />
+      <color foreground="0xFFFFFF" background="0xFF66FF" />
+     </style>
+     <p>ESCRIBE LA RESPUESTA CORRECTA</p>
+    </cell>
+    <cell type="final">
+     <style shadow="true">
+      <font family="Arial" size="18" bold="true" />
+      <color foreground="0xFFFFFF" background="0x0000FF" />
+     </style>
+     <p>¡¡¡¡¡BUENAAAAAAAAAA!!!!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xFFFFFF">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x000000" border="true" />
+    <skin file="@blue.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="382.0" cellHeight="183.0" border="true" id="primary">
+    <style shadow="true">
+     <font family="Arial" size="18" bold="true" />
+     <color foreground="0x0000FF" background="0xCC66FF" shadow="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <p>HALLAR LA ECUACIÓN DIMENSIONAL DE LA CANTIDAD DE MOVIMIENTO:</p>
+     <p>c = masa x velocidad</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="166.0" cellHeight="72.0" border="true" id="answers">
+    <style shadow="true">
+     <font family="Arial" size="18" bold="true" />
+     <color foreground="0xFF99FF" background="0x0000FF" shadow="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <p>LMT(-1)</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@associations.ComplexAssociation" name="P2" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style shadow="true">
+      <font family="Arial" size="18" bold="true" />
+      <color foreground="0xFF9900" background="0xFFFF99" />
+     </style>
+     <p>RELACIONA LA PREGUNTA CON SU RESPUESTA CORRECTA</p>
+    </cell>
+    <cell type="final">
+     <style shadow="true">
+      <font family="Arial" size="18" bold="true" />
+      <color foreground="0xFFFF99" background="0xFF9900" />
+     </style>
+     <p>¡¡¡¡LO LOGRASTE!!!!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFFFF00" border="true" />
+    <skin file="@blue.xml" />
+   </settings>
+   <cells rows="2" cols="1" cellWidth="246.0" cellHeight="200.0" border="false" id="primary">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="2" />
+    <cell id="2" image="Dibujo1.JPG" />
+    <cell>
+     <style shadow="true">
+      <font family="Arial" size="18" bold="true" />
+      <color foreground="0xCCFFFF" background="0x0000FF" />
+     </style>
+     <p>Halla la ecuación dimensional de la energía cinética</p>
+    </cell>
+   </cells>
+   <cells rows="4" cols="1" cellWidth="184.0" cellHeight="71.0" border="true" id="secondary">
+    <style>
+     <font family="Arial" size="18" bold="true" />
+     <color foreground="0x0000FF" background="0xCCFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="4" />
+    <cell>
+     <p>LMT(-2)</p>
+    </cell>
+    <cell>
+     <p>L(2)M(2)T(-2)</p>
+    </cell>
+    <cell>
+     <p>L(2)MT(-2)</p>
+    </cell>
+    <cell>
+     <p>L(1)MT(-1)</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" secondary="true" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.FillInBlanks" name="P3" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <font family="Arial" size="17" bold="true" />
+      <color foreground="0xFF3333" background="0xFFFFCC" />
+     </style>
+     <p>COMPLETA LOS ESPACIOS EN BLANCO</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial" size="17" bold="true" />
+      <color foreground="0xFF0033" background="0xFFFFCC" />
+     </style>
+     <p>¡¡¡LO LOGRASTE!!!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFFF">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x333333" border="true">
+     <size width="499" height="300" />
+    </window>
+    <skin file="@orange.xml" />
+   </settings>
+   <document>
+    <style name="targetError" base="target" foreground="0xFF0000" />
+    <style name="target" base="default" foreground="0x0000FF" target="true" />
+    <style name="default" family="Arial" background="0xFFFFFF" size="20" italic="false" bold="false" tabWidth="12" />
+    <section>
+     <p background="0xFFFFFF" Alignment="1" family="Arial">
+      <text background="0xFFFFFF" family="Arial"> </text>
+      <text background="0xFFFFFF" size="20" family="Arial" bold="true">LA ECUACIÓN DIMENSIONAL DE LA PRESIÓN ES:</text>
+     </p>
+     <p background="0xFFFFFF" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial">
+      <text background="0xFFFFFF" size="20" family="Arial">                          P =  </text>
+      <target>
+       <answer>F</answer>
+       <response fill="_" length="1" maxLength="1" />
+       <text>F</text>
+      </target>
+      <text background="0xFFFFFF" size="20" family="Arial">/</text>
+      <text background="0xFFFFFF" family="Arial">A</text>
+     </p>
+     <p background="0xFFFFFF" Alignment="0" family="Arial">
+      <text background="0xFFFFFF" size="20" family="Arial">                          P = </text>
+      <target>
+       <answer>LMT(-2)</answer>
+       <response fill="_" length="7" maxLength="7" />
+       <text>LMT(-2)</text>
+      </target>
+      <text background="0xFFFFFF" size="20" family="Arial">/L(</text>
+      <text background="0xFFFFFF" family="Arial">2)</text>
+     </p>
+     <p background="0xFFFFFF" Alignment="0" family="Arial">
+      <text background="0xFFFFFF" size="20" italic="false" family="Arial" bold="false">                          P = </text>
+      <target>
+       <answer>L(-1)MT(-2)</answer>
+       <response fill="_" length="11" maxLength="11" />
+       <text>L(-1)MT(-2)</text>
+      </target>
+     </p>
+     <p background="0xFFFFFF" family="Arial">
+      <text background="0xFFFFFF" size="20" italic="false" family="Arial" bold="false">   </text>
+     </p>
+    </section>
+   </document>
+   <evaluator class="@ComplexEvaluator" />
+  </activity>
+  <activity class="@puzzles.DoublePuzzle" name="P4" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <font family="Arial" size="17" bold="true" />
+      <color foreground="0xFFFFFF" background="0xCC00CC" />
+     </style>
+     <p>RELACIONA LA MAGNITUD CON SU UNIDAD</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial" size="17" bold="true" />
+      <color foreground="0x3300FF" background="0xFF99FF" />
+     </style>
+     <p>¡¡¡ESTE TIPO ES UN GENIOOOOOOOOOOO!!!</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xCC00CC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x9999FF" border="true" />
+    <skin file="@blue.xml" />
+   </settings>
+   <cells rows="8" cols="2" cellWidth="186.0" cellHeight="30.0" border="true">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Arial" size="17" bold="true" />
+     <color foreground="0x6600CC" background="0xFFCCFF" />
+    </style>
+    <shaper class="@Rectangular" cols="2" rows="8" />
+    <cell txtAlign="left,middle">
+     <p>1. POTENCIA</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>WATT</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>2. ALTURA</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>METRO</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>3. TRABAJO</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>JOULE</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>4. TIEMPO</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>SEGUNDO</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>5. FUERZA</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>NEWTON</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>6. PRESIÓN</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>PASCAL</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>7. VELOCIDAD ANGULAR</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>rad/s</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>8.TEMPERATURA</p>
+    </cell>
+    <cell txtAlign="left,middle">
+     <p>KELVIN</p>
+    </cell>
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.FillInBlanks" name="P5" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style shadow="true" borderStroke="0.7" markerStroke="5.0">
+      <font family="Arial" size="17" bold="true" />
+      <color foreground="0x009933" background="0xFFFFFF" />
+     </style>
+     <p>ESCRIBE EL NOMBRE DE CADA SÍMBOLO</p>
+    </cell>
+    <cell type="final">
+     <style shadow="true">
+      <font family="Arial" size="17" bold="true" />
+      <color foreground="0xFFFFFF" background="0x009933" />
+     </style>
+     <p>¡¡¡BUENA, CHATO!!!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x009933" border="true">
+     <size width="405" height="454" />
+    </window>
+    <skin file="@blue.xml" />
+   </settings>
+   <document>
+    <style name="targetError" base="target" foreground="0xFF0000" />
+    <style name="target" base="default" background="0xFFFFFF" foreground="0x0000FF" target="true" />
+    <style name="default" family="Arial" background="0x000000" foreground="0x000000" size="16" italic="false" bold="true" tabWidth="12" />
+    <section>
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="1" family="Arial">
+      <text background="0x000000" foreground="0xFFFFFF" size="16" family="Lucida Calligraphy" bold="true">RECONOCE LOS SÍMBOLOS </text>
+     </p>
+     <p background="0xFFFFFF" Alignment="1" family="Arial">
+      <text background="0x000000" foreground="0xFFFFFF" size="16" family="Lucida Calligraphy" bold="true">DE LAS SIGUIENTES MAGNITUDES</text>
+     </p>
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial">
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">    1.  F = (</text>
+      <target>
+       <answer>FUERZA</answer>
+       <response fill="_" length="6" maxLength="6" />
+       <text>FUERZA</text>
+      </target>
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">)</text>
+     </p>
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial">
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">    2.  W = (</text>
+      <target>
+       <answer>TRABAJO</answer>
+       <response fill="_" length="7" maxLength="7" />
+       <text>TRABAJO</text>
+      </target>
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">) </text>
+     </p>
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial">
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">    3.  a = (</text>
+      <target>
+       <answer>ACELERACIÓN</answer>
+       <response fill="_" length="11" maxLength="11" />
+       <text>ACELERACIÓN</text>
+      </target>
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">)</text>
+     </p>
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial">
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">    4.  A = (</text>
+      <target>
+       <answer>ÁREA</answer>
+       <response fill="_" length="4" maxLength="4" />
+       <text>ÁREA</text>
+      </target>
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">)</text>
+     </p>
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial">
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">    5.  v = (</text>
+      <target>
+       <answer>VELOCIDAD</answer>
+       <response fill="_" length="9" maxLength="9" />
+       <text>VELOCIDAD</text>
+      </target>
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">)</text>
+     </p>
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial">
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">    6.  V = (</text>
+      <target>
+       <answer>VOLUMEN</answer>
+       <response fill="_" length="7" maxLength="7" />
+       <text>VOLUMEN</text>
+      </target>
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">)</text>
+     </p>
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial">
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">    7.  P = (</text>
+      <target>
+       <answer>POTENCIA</answer>
+       <response fill="_" length="8" maxLength="8" />
+       <text>POTENCIA</text>
+      </target>
+      <text background="0x000000" foreground="0xFFFFFF" family="Arial">)</text>
+     </p>
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+     <p background="0xFFFFFF" Alignment="0" family="Arial" />
+    </section>
+   </document>
+   <evaluator class="@ComplexEvaluator" />
+  </activity>
+  <activity class="@text.FillInBlanks" name="P6" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <font family="Arial" size="17" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>COMPLETA LOS ESPACIOS EN BLANCO Y HALLARÁS LA ECUACIÓN DE B</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial" size="17" bold="true" />
+      <color foreground="0xFFFFFF" background="0x000000" />
+     </style>
+     <p>¡¡¡MUY BIEN!!!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0x9999FF">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFF33CC" border="true">
+     <size width="446" height="300" />
+    </window>
+    <skin file="@blue.xml" />
+   </settings>
+   <document>
+    <style name="targetError" base="target" foreground="0xFF0000" />
+    <style name="target" base="default" foreground="0x0000FF" target="true" />
+    <style name="default" family="Arial" background="0xFFFFFF" size="18" italic="false" bold="false" tabWidth="12" />
+    <section>
+     <p background="0xFFFFFF" family="Arial" />
+     <p background="0xFFFFFF" Alignment="1" family="Arial">
+      <text background="0xFFFFFF" size="18" family="Arial">HALLA LA ECUACIÓN DIMENSIONAL DE LA INDUCCIÓN MAGNÉTICA(B)</text>
+     </p>
+     <p background="0xFFFFFF" family="Arial" />
+     <p background="0xFFFFFF" family="Arial">
+      <text background="0xFFFFFF" size="18" family="Arial">			B = F/q.V</text>
+     </p>
+     <p background="0xFFFFFF" family="Arial">
+      <text background="0xFFFFFF" size="18" family="Arial">			B = </text>
+      <target>
+       <answer>LMT(-2)</answer>
+       <response fill="_" length="7" maxLength="7" />
+       <text>LMT(-2)</text>
+      </target>
+      <text background="0xFFFFFF" size="18" family="Arial">/</text>
+      <target>
+       <answer>ITLT(-1)</answer>
+       <response fill="_" length="8" maxLength="8" />
+       <text>ITLT(-1)</text>
+      </target>
+     </p>
+     <p background="0xFFFFFF" family="Arial">
+      <text background="0xFFFFFF" size="18" family="Arial">			B = </text>
+      <target>
+       <answer>MT(-2)I(-1)</answer>
+       <response fill="_" length="11" maxLength="11" />
+       <text>MT(-2)I(-1)</text>
+      </target>
+     </p>
+    </section>
+   </document>
+   <evaluator class="@ComplexEvaluator" />
+  </activity>
+  <activity class="@text.FillInBlanks" name="P9" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+     <p>ESCRIBE LA RESPUESTA CORRECTA</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+     <p>LO LOGRASTE</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <image name="9.png" tiled="false" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+   </settings>
+   <document>
+    <style name="targetError" base="target" foreground="0xFF0000" />
+    <style name="target" base="default" foreground="0x0000FF" target="true" />
+    <style name="default" family="Arial" background="0xFFFFFF" size="11" bold="false" italic="false" tabWidth="12" />
+    <section>
+     <p family="Arial" background="0xFFFFFF">
+      <text background="0xFFFFFF" foreground="0x000000" size="33" italic="false" bold="false" family="Arial">Sabiendo que la siguiente ecuación es dimensionalmente homogénea:   donde m = masa,    f = frecuencia,       h = constante de Planck,    halla el valor de x.</text>
+     </p>
+     <p family="Arial" background="0xFFFFFF">
+      <target>
+       <answer>[x] = LT(-1)</answer>
+       <optionList>
+        <option>[x] = LT(-1)</option>
+        <option>[x] = L(2)T(-2)</option>
+        <option>[x] = LT</option>
+       </optionList>
+       <text>[x] = LT(-1)</text>
+      </target>
+     </p>
+     <p family="Arial" background="0xFFFFFF" />
+     <p family="Arial" background="0xFFFFFF" />
+    </section>
+   </document>
+   <evaluator class="@ComplexEvaluator" />
+  </activity>
+  <activity class="@panels.InformationScreen" name="cara" code="">
+   <description />
+   <messages />
+   <settings margin="8" report="false">
+    <container bgColor="0xFFFFFF">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x000000" border="true" />
+    <skin file="@blue.xml" />
+   </settings>
+   <cells rows="2" cols="1" cellWidth="568.0" cellHeight="230.0" border="true">
+    <style />
+    <shaper class="@ClassicJigSaw" cols="1" rows="2" />
+    <cell imgAlign="right,top" image="insignia.JPG">
+     <style shadow="true" borderStroke="0.7" markerStroke="5.0">
+      <font family="Arial" size="18" bold="true" />
+      <color foreground="0x009900" background="0xFFFF99" shadow="0xFFFFFF" />
+     </style>
+     <p>I.E.Ex. Nº 1278</p>
+     <p>"La Molina"</p>
+    </cell>
+    <cell>
+     <style shadow="true" borderStroke="0.7" markerStroke="5.0">
+      <font family="Arial" size="18" bold="true" />
+      <color foreground="0xFFFF99" background="0x009933" shadow="0xCCCCCC" />
+     </style>
+     <p>CIENCIA Y TECNOLOGÍA </p>
+     <p>Prof. LUZ M. BECERRA ESPINOZA</p>
+    </cell>
+   </cells>
+  </activity>
+  <activity class="@associations.SimpleAssociation" name="fur.ass" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial" size="17" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>RELACIONA LAS DOS COLUMNAS</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial" size="17" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>¡¡¡PERFECTO!!!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFF80">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@blue.xml" />
+   </settings>
+   <cells rows="4" cols="1" cellWidth="140.0" cellHeight="100.0" border="true" id="primary">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Arial" size="17" bold="true" />
+     <color background="0xCCFFCC" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="4" />
+    <cell>
+     <p>[F]</p>
+    </cell>
+    <cell>
+     <p>[V]</p>
+    </cell>
+    <cell>
+     <p>[W]</p>
+    </cell>
+    <cell>
+     <p>[a]</p>
+    </cell>
+   </cells>
+   <cells rows="4" cols="1" cellWidth="140.0" cellHeight="100.0" border="true" id="secondary">
+    <style>
+     <font family="Arial" size="17" bold="true" />
+     <color background="0xFFFFCC" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="4" />
+    <cell>
+     <p>LMT(-2)</p>
+    </cell>
+    <cell>
+     <p>L(3)</p>
+    </cell>
+    <cell>
+     <p>L(2)MT(-2)</p>
+    </cell>
+    <cell>
+     <p>LT(-2)</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="homo.ass" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial" size="17" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <p>ESCRIBE LA ECUACIÓN DIMENSIONAL DE CADA UNA DE LAS MAGNITUDES </p>
+    </cell>
+    <cell type="final">
+     <style shadow="true">
+      <font family="Arial" size="17" bold="true" />
+      <color background="0xFFA8FF" />
+     </style>
+     <p>MUY BIEN</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <helpWindow showSolution="true" />
+    <container bgColor="0xFFFFFF">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCCCFF" border="true" />
+    <skin file="@blue.xml" />
+   </settings>
+   <cells rows="1" cols="8" cellWidth="140.0" cellHeight="191.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="37" bold="true" />
+     <color background="0xFFA8FF" />
+    </style>
+    <shaper class="@Rectangular" cols="8" rows="1" />
+    <cell imgAlign="middle,bottom" avoidOverlapping="true" image="fuerza.JPG">
+     <style>
+      <color background="0xFFCCFF" />
+     </style>
+     <p>FUERZA</p>
+    </cell>
+    <cell imgAlign="middle,bottom" avoidOverlapping="true" image="BALANZA.JPG">
+     <style>
+      <color background="0xFFCCFF" />
+     </style>
+     <p>MASA</p>
+    </cell>
+    <cell imgAlign="middle,bottom" avoidOverlapping="true" image="ILUMIN.JPG">
+     <style>
+      <color background="0xFFCCFF" />
+     </style>
+     <p>INTENSIDAD LUMINOSA</p>
+    </cell>
+    <cell imgAlign="middle,bottom" avoidOverlapping="true" image="trabajo.JPG">
+     <style>
+      <color background="0xFFCCFF" />
+     </style>
+     <p>TRABAJO</p>
+    </cell>
+    <cell imgAlign="middle,bottom" avoidOverlapping="true" image="velo.JPG">
+     <style>
+      <color background="0xFFCCFF" />
+     </style>
+     <p>VELOCIDAD </p>
+    </cell>
+    <cell>
+     <style>
+      <color background="0xFFCCFF" />
+     </style>
+     <p>VOLUMEN</p>
+    </cell>
+    <cell txtAlign="middle,top" imgAlign="middle,bottom" avoidOverlapping="true" image="IELECTR.JPG">
+     <style>
+      <color background="0xFFCCFF" />
+     </style>
+     <p>INTENSIDAD DE LA CORRIENTE ELÉCTRICA</p>
+    </cell>
+    <cell>
+     <style>
+      <color background="0xFFCCFF" />
+     </style>
+     <p>CANTIDAD DE SUSTANCIA</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="8" cellWidth="140.0" cellHeight="100.0" border="true" id="answers">
+    <style>
+     <color background="0xFFA8FF" />
+    </style>
+    <shaper class="@Rectangular" cols="8" rows="1" />
+    <cell>
+     <p>LMT(-2)</p>
+    </cell>
+    <cell>
+     <p>M</p>
+    </cell>
+    <cell>
+     <p>J</p>
+    </cell>
+    <cell>
+     <p>L(2)MT(-2)</p>
+    </cell>
+    <cell>
+     <p>LT(-1)</p>
+    </cell>
+    <cell>
+     <p>L(3)</p>
+    </cell>
+    <cell>
+     <p>I</p>
+    </cell>
+    <cell>
+     <p>N</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@textGrid.WordSearch" name="magfu.sop" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="37" />
+      <color foreground="0x0000FF" background="0xFFFF97" />
+     </style>
+     <p>ENCUENTRA LAS SIETE MAGNITUDES FUNDAMENTALES</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="37" />
+      <color foreground="0x0000FF" background="0xFFFF97" />
+     </style>
+     <p>¡¡¡LO LOGRASTE!!!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@blue.xml" />
+   </settings>
+   <textGrid rows="21" columns="10" cellWidth="40.0" cellHeight="40.0" border="true">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Comic Sans MS" size="48" />
+     <color foreground="0x0000FF" background="0xFFFF97" />
+    </style>
+    <text>
+     <row>ICANTIDADDESUSTANCIA*</row>
+     <row>LONGITUD**********E**</row>
+     <row>U***E*************L**</row>
+     <row>M***MASA**********E**</row>
+     <row>I***P*************C**</row>
+     <row>N***O*************T**</row>
+     <row>O*****************R**</row>
+     <row>S*****************I**</row>
+     <row>ARUTAREPMET*******C**</row>
+     <row>******************A**</row>
+    </text>
+   </textGrid>
+   <clues>
+    <clue id="0">LONGITUD</clue>
+    <clue id="1">MASA</clue>
+    <clue id="2">TIEMPO</clue>
+    <clue id="3">TEMPERATURA</clue>
+    <clue id="4">ILUMINOSA</clue>
+    <clue id="5">IELECTRICA</clue>
+    <clue id="6">CANTIDADDESUSTANCIA</clue>
+   </clues>
+   <cells rows="2" cols="3" cellWidth="153.0" cellHeight="132.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="37" />
+     <color foreground="0x0000FF" background="0xFFFF97" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell image="REGLA.JPG" />
+    <cell image="BALANZA.JPG" />
+    <cell image="RELOJ.JPG" />
+    <cell image="TEMPE.JPG" />
+    <cell image="ILUMIN.JPG" />
+    <cell image="IELECTR.JPG" />
+   </cells>
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.FillInBlanks" name="magn.txa" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Comic Sans MS" size="33" />
+      <color background="0x6CFFB6" />
+     </style>
+     <p>MARCA LA RESPUESTA CORRECTA</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Comic Sans MS" size="33" />
+      <color background="0x6CFFB6" />
+     </style>
+     <p>BUENAAAAAAAAAAA</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0x008000">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xC0C0C0" border="true">
+     <size width="663" height="330" />
+    </window>
+    <skin file="@blue.xml" />
+   </settings>
+   <document>
+    <style name="targetError" base="target" background="0xFF0000" foreground="0xFFFFFF" />
+    <style name="target" base="default" background="0xC0C0C0" foreground="0x0000FF" target="true" />
+    <style name="default" family="Comic Sans MS" background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" tabWidth="17" />
+    <section>
+     <p background="0x6CFFB6" foreground="0x000000" size="33" Alignment="1" italic="false" family="Comic Sans MS" bold="false">
+      <text background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS">RECONOCE QUÉ CLASE DE MAGNITUDES SON </text>
+     </p>
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS" />
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS">
+      <text background="0x6CFFB6" foreground="0x000000" size="28" italic="false" family="Comic Sans MS" bold="false">1. Masa:</text>
+      <target>
+       <answer>MAG. FUNDAMENTAL</answer>
+       <optionList>
+        <option>MAG. VECTORIAL</option>
+        <option>MAG. DERIVADA</option>
+        <option>MAG. FUNDAMENTAL</option>
+       </optionList>
+       <text>MAG. FUNDAMENTAL</text>
+      </target>
+     </p>
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS" />
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS">
+      <text background="0x6CFFB6" foreground="0x000000" size="28" italic="false" family="Comic Sans MS" bold="false">2. Velocidad:</text>
+      <target>
+       <answer>MAG. DERIVADA</answer>
+       <optionList>
+        <option>MAG. ESCALAR</option>
+        <option>MAG. FUNDAMENTAL</option>
+        <option>MAG. DERIVADA</option>
+       </optionList>
+       <text>MAG. DERIVADA</text>
+      </target>
+     </p>
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS" />
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS">
+      <text background="0x6CFFB6" foreground="0x000000" size="28" italic="false" family="Comic Sans MS" bold="false">3. Radián: </text>
+      <target>
+       <answer>MAG. AUXILIAR</answer>
+       <optionList>
+        <option>MAG. VECTORIAL</option>
+        <option>MAG. AUXILIAR</option>
+        <option>MAG. ESCALAR</option>
+       </optionList>
+       <text>MAG. AUXILIAR</text>
+      </target>
+     </p>
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS" />
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS">
+      <text background="0x6CFFB6" foreground="0x000000" size="28" italic="false" family="Comic Sans MS" bold="false">4. Temperatura: </text>
+      <target>
+       <answer>MAG. FUNDAMENTAL</answer>
+       <optionList>
+        <option>MAG. FUNDAMENTAL</option>
+        <option>MAG. AUXILIAR</option>
+        <option>MAG. VECTORIAL</option>
+       </optionList>
+       <text>MAG. FUNDAMENTAL</text>
+      </target>
+     </p>
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS" />
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS">
+      <text background="0x6CFFB6" foreground="0x000000" size="28" italic="false" family="Comic Sans MS" bold="false">5. Potencia: </text>
+      <target>
+       <answer>MAG. DERIVADA</answer>
+       <optionList>
+        <option>MAG. FUNDAMENTAL</option>
+        <option>MAG. VECTORIAL</option>
+        <option>MAG. DERIVADA</option>
+       </optionList>
+       <text>MAG. DERIVADA</text>
+      </target>
+     </p>
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS" />
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS">
+      <text background="0x6CFFB6" foreground="0x000000" size="28" italic="false" family="Comic Sans MS" bold="false">6. Intensidad luminosa: </text>
+      <target>
+       <answer>MAG. FUNDAMENTAL</answer>
+       <optionList>
+        <option>MAG. FUNDAMENTAL</option>
+        <option>MAG. AUXILIAR</option>
+        <option>MAG. VECTORIAL</option>
+       </optionList>
+       <text>MAG. FUNDAMENTAL</text>
+      </target>
+     </p>
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS" />
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS">
+      <text background="0x6CFFB6" foreground="0x000000" size="28" italic="false" family="Comic Sans MS" bold="false">7. Volumen: </text>
+      <target>
+       <answer>MAG. DERIVADA</answer>
+       <optionList>
+        <option>MAG. FUNDAMENTAL</option>
+        <option>MAG. AUXILIAR</option>
+        <option>MAG. DERIVADA</option>
+       </optionList>
+       <text>MAG. DERIVADA</text>
+      </target>
+     </p>
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS" />
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS">
+      <text background="0x6CFFB6" foreground="0x000000" size="28" italic="false" family="Comic Sans MS" bold="false">8. Cantidad de sustancia: </text>
+      <target>
+       <answer>MAG. FUNDAMENTAL</answer>
+       <optionList>
+        <option>MAG. VECTORIAL</option>
+        <option>MAG. DERIVADA</option>
+        <option>MAG. FUNDAMENTAL</option>
+       </optionList>
+       <text>MAG. FUNDAMENTAL</text>
+      </target>
+     </p>
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS" />
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS">
+      <text background="0x6CFFB6" foreground="0x000000" size="28" italic="false" family="Comic Sans MS" bold="false">9. Trabajo: </text>
+      <target>
+       <answer>MAG. DERIVADA</answer>
+       <optionList>
+        <option>MAG. DERIVADA</option>
+        <option>MAG. AUXILIAR</option>
+       </optionList>
+       <text>MAG. DERIVADA</text>
+      </target>
+     </p>
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS" />
+     <p background="0x6CFFB6" foreground="0x000000" size="33" italic="false" bold="false" family="Comic Sans MS">
+      <text background="0x6CFFB6" foreground="0x000000" size="28" italic="false" family="Comic Sans MS" bold="false">10. Estererradián: </text>
+      <target>
+       <answer>MAG. AUXILIAR</answer>
+       <optionList>
+        <option>MAG. DERIVADA</option>
+        <option>MAG. AUXILIAR</option>
+       </optionList>
+       <text>MAG. AUXILIAR</text>
+      </target>
+     </p>
+    </section>
+   </document>
+   <evaluator class="@ComplexEvaluator" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="p8" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+     <p>ESCRIBE LA RESPUESTA CORRECTA</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+     <p>EXCELENETE</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFFF">
+     <image name="Y.png" tiled="false" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFFFFFF" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="300.0" cellHeight="200.0" border="true" id="primary">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+     <p>Si la siguiente ecuación es dimensionalmente correcta, halla las dimensiones de a:    </p>
+     <p> Donde: </p>
+     <p>L = longitud; m = masa, </p>
+     <p>e = espacio,  t = tiempo.</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="100.0" cellHeight="80.0" border="true" id="answers">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+     <p>[a] = ML(2)</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="BALANZA.JPG" file="balanza.jpg" />
+  <media name="Dibujo1.JPG" file="dibujo1.jpg" />
+  <media name="fuerza.JPG" file="fuerza.jpg" />
+  <media name="IELECTR.JPG" file="ielectr.jpg" />
+  <media name="ILUMIN.JPG" file="ilumin.jpg" />
+  <media name="insignia.JPG" file="insignia.jpg" />
+  <media name="REGLA.JPG" file="regla.jpg" />
+  <media name="RELOJ.JPG" file="reloj.jpg" />
+  <media name="TEMPE.JPG" file="tempe.jpg" />
+  <media name="trabajo.JPG" file="trabajo.jpg" />
+  <media name="velo.JPG" file="velo.jpg" />
+  <media name="9.png" file="9.png" />
+  <media name="Y.png" file="y.png" />
+ </mediaBag>
+</JClicProject>
+
